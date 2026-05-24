@@ -1,0 +1,4 @@
+UPDATE app_users
+SET role = 'STATE_REVIEW_TEAM',
+    updated_at = CURRENT_TIMESTAMP
+WHERE role = 'REVIEW_OFFICER';

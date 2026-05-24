@@ -1,0 +1,10 @@
+/target/
+.m2/
+uploads/
+scratch/
+*.log
+maven_output*.txt
+maven_h2_output.txt
+.idea/
+.vscode/
+.DS_Store
